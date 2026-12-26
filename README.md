@@ -1,7 +1,6 @@
 <img width="1343" height="327" alt="Screenshot 2026-09-25 at 8 43 19 PM" src="https://github.com/user-attachments/assets/8a7785fd-2cbd-49b3-9548-4a98fe209a07" />
 
 
-
 # DOT DOT.
 
 DOT DOT is a browser-based QR code studio for creating, customizing, and exporting QR codes.
